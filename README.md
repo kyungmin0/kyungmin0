@@ -1,7 +1,7 @@
 
 ## About Me
 
-**[Software Engineering Student]** at Kwangwoon Univ (2022.03 ~ Present)
+**Software Engineering Student** at Kwangwoon Univ (2022.03 ~ Present)
 
 Researher and engineer focused on **Computer Vision**. Passionate about building scalable systems and solving real-world problems.
 
@@ -9,7 +9,7 @@ Researher and engineer focused on **Computer Vision**. Passionate about building
 
 ## Research Interests
 
-- **Computer Vision**: Real-time object detection
+- **Computer Vision**: Real-time object detection, tracking
 
 ---
 
